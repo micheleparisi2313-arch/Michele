@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const VOCI = [
   ["/cliente", "Oggi", 0],
-  ["/cliente/allenamento", "Allenamento", 2],
+  ["/cliente/allenamento", "Allenamento", 0],
   ["/cliente/nutrizione", "Nutrizione", 4],
   ["/cliente/progressi", "Progressi", 3],
   ["/cliente/profilo", "Profilo", 0],

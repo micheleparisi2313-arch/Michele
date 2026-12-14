@@ -5,6 +5,7 @@ import { AreaTesto, BottoneLink, Campo, Caricamento, Etichetta, Scheda, Vuoto, c
 import { FormAzione } from "@/components/form-azione";
 import { AttivaCliente, InvitoCliente } from "@/components/coach/invito-cliente";
 import { ElencoAzioni, NuovaAzione } from "@/components/coach/azioni-cliente";
+import { AllenamentoCliente } from "@/components/coach/allenamento-cliente";
 import { richiediCoach } from "@/lib/auth";
 import { SESSI, SEZIONI_CLINICHE, etichetta } from "@/lib/domain/catalogo";
 import { eta, nomeCompleto, iniziali } from "@/lib/domain/clienti";
@@ -17,7 +18,7 @@ export const metadata = { title: "Scheda cliente" };
 // Le schede sono le stesse del pannello di riferimento; quelle delle fasi successive mostrano quando arrivano.
 const SCHEDE = [
   ["panoramica", "Panoramica", 0],
-  ["allenamento", "Allenamento", 2],
+  ["allenamento", "Allenamento", 0],
   ["progressi", "Progressi", 3],
   ["questionari", "Questionari", 3],
   ["metriche", "Metriche", 3],
@@ -104,6 +105,7 @@ async function Contenuto({
       {scheda === "panoramica" && (
         <Panoramica cliente={cliente} azioni={(azioni ?? []) as Azione[]} tipi={(tipiAzione ?? []) as TipoAzione[]} inviti={(inviti ?? []) as Invito[]} />
       )}
+      {scheda === "allenamento" && <AllenamentoCliente clientId={id} />}
       {scheda === "clinici" && <Clinici cliente={cliente} />}
       {scheda === "altro" && <Altro cliente={cliente} />}
       {SCHEDE.find(([k]) => k === scheda)![2] > 0 && (

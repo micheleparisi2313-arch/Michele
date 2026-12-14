@@ -13,11 +13,11 @@ export const MENU: GruppoMenu[] = [
   {
     titolo: "Allenamento",
     voci: [
-      { href: "/coach/programmi", nome: "Programmi", fase: 2 },
-      { href: "/coach/allenamenti", nome: "Allenamenti completati", fase: 2 },
-      { href: "/coach/esecuzioni", nome: "Esecuzioni", fase: 2 },
-      { href: "/coach/workout", nome: "Workout e blocchi", fase: 2 },
-      { href: "/coach/progressioni", nome: "Progressioni", fase: 2 },
+      { href: "/coach/programmi", nome: "Programmi" },
+      { href: "/coach/allenamenti", nome: "Allenamenti completati" },
+      { href: "/coach/esecuzioni", nome: "Esecuzioni" },
+      { href: "/coach/workout", nome: "Workout e blocchi" },
+      { href: "/coach/progressioni", nome: "Progressioni" },
       { href: "/coach/esercizi", nome: "Libreria esercizi" },
     ],
   },
