@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { LogoMP } from "@/components/brand/logo";
 import Link from "next/link";
 
 const VOCI = [
@@ -14,7 +14,7 @@ export default function LayoutCliente({ children }: LayoutProps<"/cliente">) {
   return (
     <div className="mx-auto flex min-h-dvh max-w-md flex-col">
       <header className="flex items-center gap-3 px-5 pb-2 pt-6">
-        <Image src="/brand/logo-mp-nero.png" alt="MP Coaching" width={44} height={28} className="dark:invert" />
+        <LogoMP larghezza={44} className="text-abete" />
         <span className="eyebrow">MP Coaching</span>
       </header>
       <main className="flex-1 px-5 pb-28 pt-4">{children}</main>

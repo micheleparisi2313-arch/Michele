@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { LogoMP } from "@/components/brand/logo";
 import Link from "next/link";
 import { Suspense } from "react";
 import { Navigazione } from "@/components/coach/navigazione";
@@ -10,7 +10,7 @@ export default function LayoutCoach({ children }: LayoutProps<"/coach">) {
     <div className="min-h-dvh lg:grid lg:grid-cols-[248px_1fr]">
       <aside className="border-b border-dolomia bg-carta px-4 py-5 lg:sticky lg:top-0 lg:h-dvh lg:overflow-y-auto lg:border-b-0 lg:border-r">
         <Link href="/coach" className="mb-6 flex items-center gap-3 px-3">
-          <Image src="/brand/logo-mp-nero.png" alt="MP Coaching" width={48} height={31} className="dark:invert" />
+          <LogoMP larghezza={48} className="text-abete" />
           <span className="font-display text-base font-bold text-abete">Coach</span>
         </Link>
         <details className="lg:hidden">

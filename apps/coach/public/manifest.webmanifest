@@ -4,8 +4,8 @@
   "description": "Allenamento, alimentazione e progressi con il tuo coach.",
   "start_url": "/cliente",
   "display": "standalone",
-  "background_color": "#f4f6f5",
-  "theme_color": "#1e3a2f",
+  "background_color": "#111214",
+  "theme_color": "#111214",
   "lang": "it",
   "icons": [{ "src": "/brand/logo-mp-nero.png", "sizes": "512x512", "type": "image/png" }]
 }
