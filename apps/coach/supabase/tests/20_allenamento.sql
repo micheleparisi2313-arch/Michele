@@ -80,8 +80,11 @@ do $$ begin
     perform public.save_program_structure('bbbbbbbb-0000-0000-0000-000000000099', jsonb_build_object('weeks', jsonb_build_array(
       jsonb_build_object('id', 'cccccccc-0000-0000-0000-000000000001', 'position', 1, 'workouts', '[]'::jsonb))));
     raise exception 'furto di settimana';
-  exception when raise_exception then
-    if sqlerrm = 'furto di settimana' then raise; end if;
+  exception
+    -- Rifiutato dal controllo della funzione o, a seconda del piano, direttamente dalla RLS.
+    when insufficient_privilege then null;
+    when raise_exception then
+      if sqlerrm = 'furto di settimana' then raise; end if;
   end;
 end $$;
 
