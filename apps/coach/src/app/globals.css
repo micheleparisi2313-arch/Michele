@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Palette MP Coaching: la stessa dell'app di sci (montagna neutra, un solo accento). */
+:root {
+  --neve: #f4f6f5;
+  --carta: #ffffff;
+  --abete: #1e3a2f;
+  --roccia: #5c6660;
+  --dolomia: #ddd5cc;
+  --larice: #c2701c;
+  --testo: #17201c;
+  --morbido: #e9eeeb;
+  --ok: #2f7a4f;
+  --errore: #b5453a;
+  --su-primario: #f4f6f5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --neve: #0f1714;
+    --carta: #16211d;
+    --abete: #e6ece8;
+    --roccia: #a3aca7;
+    --dolomia: #2c3833;
+    --larice: #e0913a;
+    --testo: #e6ece8;
+    --morbido: #1d2a25;
+    --ok: #5bb27f;
+    --errore: #e07065;
+    --su-primario: #10130f;
+  }
+}
+
+@theme inline {
+  --color-neve: var(--neve);
+  --color-carta: var(--carta);
+  --color-abete: var(--abete);
+  --color-roccia: var(--roccia);
+  --color-dolomia: var(--dolomia);
+  --color-larice: var(--larice);
+  --color-testo: var(--testo);
+  --color-morbido: var(--morbido);
+  --color-ok: var(--ok);
+  --color-errore: var(--errore);
+  --color-su-primario: var(--su-primario);
+  --font-display: var(--font-besley), Georgia, serif;
+  --font-sans: var(--font-instrument), system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+body {
+  background: var(--neve);
+  color: var(--testo);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--larice);
+  outline-offset: 2px;
+}
+
+.eyebrow {
+  font: 500 11px/1 var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--roccia);
+}
