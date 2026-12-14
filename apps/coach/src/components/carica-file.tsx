@@ -19,7 +19,7 @@ export function CaricaFile({
   registra,
   etichetta = "Carica",
 }: {
-  bucket: "client-files" | "exercise-media";
+  bucket: "client-files" | "exercise-media" | "executions";
   cartella: string;
   accetta?: string;
   registra: (nome: string, path: string) => Promise<StatoForm>;

@@ -31,3 +31,14 @@ export function giorniAllaScadenza(data: string | null, oggi: Date = new Date())
 export function giorniFa(n: number, oggi: Date = new Date()) {
   return new Date(oggi.getTime() - n * 86_400_000).toISOString();
 }
+
+// Data di oggi (fuso locale del server) in formato AAAA-MM-GG.
+export function oggiISO(oggi: Date = new Date()) {
+  const p = (n: number) => String(n).padStart(2, "0");
+  return `${oggi.getFullYear()}-${p(oggi.getMonth() + 1)}-${p(oggi.getDate())}`;
+}
+
+export function dataBreve(d: string | null | undefined) {
+  if (!d) return "";
+  return new Date(d.length === 10 ? `${d}T00:00:00` : d).toLocaleDateString("it-IT", { day: "numeric", month: "short", year: "numeric" });
+}
